@@ -29,6 +29,6 @@ export const environment = {
     "@udistrital/gestion-personas-mf":
       "https://pruebasagoraproveedor.portaloas.udistrital.edu.co/main.js",
     "@udistrital/gestion-cotizaciones-mf":
-      "PENDIENTE POR DEFINIR",
+      "https://pruebasagoracotizaciones.portaloas.udistrital.edu.co/main.js",
   },
 };
